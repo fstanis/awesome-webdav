@@ -294,6 +294,7 @@ _General purpose apps to browse and manage files on a WebDAV server_
 _Apps that support WebDAV in some form, e.g. for backup and sync_
 
 - [1Writer](https://apps.apple.com/app/1writer-markdown-text-editor/id680469088) - Markdown text editor that supports importing from WebDAV.
+- [ALinkgram](https://apps.apple.com/us/app/alinkgram/id6834787235) - Unofficial third-party Telegram client that can save downloaded chat files to a WebDAV or SMB server and open them from there. `Proprietary`
 - [BeeCount](https://apps.apple.com/app/id6754611670) – Privacy-first expense tracker with multi-backend cloud sync including WebDAV. [Source](https://github.com/TNT-Likely/BeeCount). `Source-Available` `Dart`
 - [beorg](https://apps.apple.com/app/beorg-to-do-list-agenda/id1238649962) - TO-DO list and agenda app with WebDAV sync support.
 - [GoodReader](https://apps.apple.com/app/goodreader-pdf-editor-viewer/id777310222) - PDF viewer and editor that supports WebDAV sync.
