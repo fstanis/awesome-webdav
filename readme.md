@@ -298,6 +298,7 @@ _Apps that support WebDAV in some form, e.g. for backup and sync_
 - [BeeCount](https://apps.apple.com/app/id6754611670) – Privacy-first expense tracker with multi-backend cloud sync including WebDAV. [Source](https://github.com/TNT-Likely/BeeCount). `Source-Available` `Dart`
 - [beorg](https://apps.apple.com/app/beorg-to-do-list-agenda/id1238649962) - TO-DO list and agenda app with WebDAV sync support.
 - [GoodReader](https://apps.apple.com/app/goodreader-pdf-editor-viewer/id777310222) - PDF viewer and editor that supports WebDAV sync.
+- [Infinity Vaults](https://apps.apple.com/app/id6741082679) - Encrypted vault that can run a WebDAV server on the phone, so vault folders can be copied over Wi-Fi from Finder or any WebDAV client. `Proprietary`
 - [Joplin](https://apps.apple.com/app/joplin/id1315599797) - Note taking and to-do application that supports WebDAV sync.
 - [Notability](https://apps.apple.com/app/notability/id360593530) - Note-taking app that supports WebDAV for backups.
 - [Notebooks 10](https://apps.apple.com/app/notebooks-write-and-organize/id1490084838) - Writing app, a text and markdown editor with WebDAV support.
