@@ -193,6 +193,7 @@ _Apps used for backup and/or synchronizing data between multiple destinations_
 - [Duplicati](https://github.com/duplicati/duplicati) - Supports WebDAV as a backup target (for Windows, Mac and Linux).
 - [GNOME Déjà Dup](https://wiki.gnome.org/Apps/DejaDup) - Supports WebDAV as a backup target.
 - [ioBroker.backitup](https://github.com/simatec/ioBroker.backitup) - a module for ioBroker home automation.
+- [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) - Encrypts files on your computer before backing them up to a WebDAV server; public beta (for Windows and Linux). `GPL-3.0-or-later`
 
 ### Other apps
 
