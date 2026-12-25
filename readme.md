@@ -26,7 +26,7 @@ A curated list of awesome apps that support the WebDAV protocol ([RFC 4918](http
   - [C++](#c-1)
   - [Go](#go)
   - [Java](#java)
-  - [JavaScript](#javascript)
+  - [JavaScript and Dart](#javascript-and-dart)
   - [Python](#python)
 - [Cloud providers](#cloud-providers)
 - [Extensions](#extensions)
