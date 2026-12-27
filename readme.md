@@ -177,6 +177,7 @@ _General purpose apps to browse and manage files on a WebDAV server_
 - [Commander One](https://mac.eltima.com/file-manager.html) - A file manager for macOS
 - [CloudMounter](https://mac.eltima.com/mount-cloud-drive.html) - mounting cloud storages for macOS
 - [Cyberduck](https://cyberduck.io/) - Libre server and cloud storage browser with WebDAV support (for Windows and Mac).
+- [DirDeck](https://dirdeck.com/en/finder-alternative/#specs-heading) - A macOS file manager that saves WebDAV locations in the sidebar and opens them alongside local folders. `Proprietary`
 - [ForkLift](https://binarynights.com/) - A dual pane file manager and file transfer client for macOS.
 - [Mountain Duck](https://mountainduck.io/) - Lets you mount server and cloud storage including WebDAV as a disk (for Windows and Mac).
 - [Transmit](https://panic.com/transmit/) - A file transfer apps for macOS
