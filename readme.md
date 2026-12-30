@@ -66,6 +66,7 @@ _Setting up a WebDAV server_
 _Standalone servers and personal cloud solutions specifically built for WebDAV and its extensions_
 
 - [asgi-webdav](https://github.com/rexzhang/asgi-webdav) - an asynchronous WebDAV server, Support multi-provider, multi-account and permission control. `MIT` `Python`
+- [blood-dav](https://github.com/blood-labs/blood-dav#try-it) - a WebDAV server for testing sync clients with files in memory or on disk (macOS and Linux, developer preview). `MIT` `Blood`
 - [copyparty](https://github.com/9001/copyparty) - a portable file server with resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails. It has an [Android app](https://f-droid.org/packages/me.ocv.partyup/).  `MIT` `Python`
 - [Davis](https://github.com/tchapi/davis) - a simple interfacefor `sabre/dav` based on `Symfony` and `Bootstrap`, largely inspired by `Baïkal`.
 - [dave](https://github.com/micromata/dave/) - a simple WebDAV server written in Go. `Apache-2.0` `Golang`
