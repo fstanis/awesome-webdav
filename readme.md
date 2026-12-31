@@ -369,6 +369,7 @@ _Cloud services that offer a WebDAV server or otherwise allow access via WebDAV_
 - [CloudMe](https://www.cloudme.com/en/webdav) - cloud solution.  Based in Sweden.
 - [EDIS](https://www.edis.at/) - a (web) server and infrastructure hoster. Based in Austria.
 - [FastMail](https://www.fastmail.help/hc/en-us/articles/1500000277882-Remote-file-access) - an Email service with WebDAV access to files. Based in Australia.
+- [Fastwater](https://fastwater.app/docs/webdav) - a cloud torrent service with read-only WebDAV access to the files you save.
 - [GM Cloud](https://www.gmx.com/cloud/) -  a Web portal with cloud feature. Based in Germany.
 - [IceDrive](https://icedrive.net/) - a cloud solution. Based in UK.
 - [infomaniak](https://www.infomaniak.com/) - The Ethical Cloud and colaboration service. Based in Switzerland.
