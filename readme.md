@@ -79,6 +79,7 @@ _Standalone servers and personal cloud solutions specifically built for WebDAV a
 - [Nephele Serve](https://www.npmjs.com/package/nephele-serve) - File System or S3 Backed WebDAV Server. `Apache-2.0`
 - [ownCloud](https://doc.owncloud.org/server/latest/user_manual/files/access_webdav.html) - Personal cloud solution, brother project to the `NextCloud`.  `AGPL-3.0` `PHP`
 - [PicoDAV](https://github.com/kd2org/picodav/) - A lightweight single-file WebDAV server that can be dropped in any shared webhosting, including a web UI `AGPL` `PHP`
+- [PocketFlow for PocketBook](https://ealol2142.github.io/PocketFlow/webdav/) - Serves a PocketBook e-reader’s folders over WebDAV for read and write access on a trusted local network. `MIT` `Golang`
 - [QuickDAV](https://sciactive.com/quickdav/) - Network file transfer app. [Sources](https://github.com/sciactive/quickdav). `Apache-2.0`
 - [phởdav (a.k.a. chezdav)](https://wiki.gnome.org/phodav) - A minimal open source WebDAV server, ideal for sharing one folder (for FreeBSD, Linux, and Windows).
 - [miniserve](https://github.com/svenstaro/miniserve) - A file sharing server, supports read-only WebDAV
